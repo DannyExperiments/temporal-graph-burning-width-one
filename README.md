@@ -1,5 +1,6 @@
 # Temporal graph burning at edge-interval-membership width one
 
+[![Lean · phase B confinement](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/temporal-graph-burning-width-one/actions/workflows/pdf.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24568155.svg)](https://doi.org/10.5281/zenodo.24568155)
 
@@ -22,3 +23,7 @@ The problem is in [Hand’s thesis, §6.1](https://doi.org/10.5525/gla.thesis.84
 [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Status](STATUS.md)
 
 [Release v1.0.0](https://github.com/DannyExperiments/temporal-graph-burning-width-one/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24568155) · [Citation](CITATION.cff)
+
+## Lean verification
+
+Every path through phase B preserves the element label of its starting center or incidence relay. If all starting labels belong to an input set, every reached center belongs to it. The proof allows both orientations and any ordering of phase B contacts. The ignition budget, the other phases, and NP-completeness are proved in the paper. [Lean source and replay](formalization/README.md)
